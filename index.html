@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Monster X Unisex Fitness Gym | Train Hard. Stay Strong.</title>
+<meta name="description" content="Monster X Unisex Fitness Gym — premium fitness training, expert trainers, modern equipment and flexible memberships." />
+<meta name="theme-color" content="#0A0A0B" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Monster X Unisex Fitness Gym | Train Hard. Stay Strong." />
+<meta property="og:description" content="Premium fitness training, expert trainers, modern equipment and flexible memberships." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80" />
+
+<!-- Local Business Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "Monster X Unisex Fitness Gym",
+  "description": "Premium unisex fitness gym offering strength training, personal training, HIIT and more.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[ENTER FULL GYM ADDRESS]",
+    "addressLocality": "[ENTER CITY / AREA]"
+  },
+  "telephone": "[ENTER PHONE NUMBER]",
+  "openingHours": "Mo-Sa 06:00-22:00, Su 07:00-13:00"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+<style>
+  :root{
+    --ink:#0A0A0B;
+    --char:#141416;
+    --char-2:#1C1C1F;
+    --line:#2A2A2E;
+    --bone:#F3F1EC;
+    --smoke:#9A9AA0;
+    --red:#E8291C;
+    --orange:#FF7A1A;
+    --gradient: linear-gradient(90deg, var(--red), var(--orange));
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--ink);
+    color:var(--bone);
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+  }
+  .font-display{font-family:'Anton',sans-serif; letter-spacing:0.5px;}
+  .font-mono{font-family:'Space Mono',monospace;}
+  .text-gradient{
+    background:var(--gradient);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .bg-gradient-brand{background:var(--gradient);}
+  .btn-primary{
+    background:var(--gradient);
+    color:#fff;
+    font-weight:800;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    transition:transform .25s ease, box-shadow .25s ease, filter .25s ease;
+    box-shadow:0 8px 30px -8px rgba(232,41,28,0.55);
+  }
+  .btn-primary:hover{transform:translateY(-2px) scale(1.02); filter:brightness(1.08); box-shadow:0 14px 40px -8px rgba(255,122,26,0.6);}
+  .btn-outline{
+    border:1.5px solid rgba(243,241,236,0.35);
+    color:var(--bone);
+    font-weight:800;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    transition:all .25s ease;
+    background:rgba(255,255,255,0.02);
+  }
+  .btn-outline:hover{border-color:var(--orange); background:rgba(255,122,26,0.08); transform:translateY(-2px);}
+  .card{
+    background:linear-gradient(180deg, var(--char) 0%, var(--char-2) 100%);
+    border:1px solid var(--line);
+  }
+  .card-glass{
+    background:rgba(28,28,31,0.55);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .eyebrow{
+    font-family:'Space Mono',monospace;
+    letter-spacing:0.25em;
+    text-transform:uppercase;
+    font-size:0.72rem;
+    color:var(--orange);
+  }
+  .divider-tape{
+    height:4px;
+    width:64px;
+    background:var(--gradient);
+    border-radius:2px;
+  }
+  .section-pad{padding-top:6rem; padding-bottom:6rem;}
+  @media(max-width:768px){.section-pad{padding-top:4rem; padding-bottom:4rem;}}
+
+  /* diagonal clip separators */
+  .clip-diag-b{clip-path:polygon(0 0,100% 0,100% 92%,0 100%);}
+  .clip-diag-t{clip-path:polygon(0 8%,100% 0,100% 100%,0 100%);}
+
+  /* header shrink */
+  #site-header{transition:padding .3s ease, background-color .3s ease, box-shadow .3s ease;}
+  #site-header.scrolled{padding-top:0.5rem; padding-bottom:0.5rem; background-color:rgba(10,10,11,0.85); backdrop-filter:blur(10px); box-shadow:0 8px 24px -12px rgba(0,0,0,0.6);}
+
+  /* reveal */
+  .reveal{opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* scoreboard numbers */
+  .scoreboard{
+    font-family:'Space Mono',monospace;
+    font-weight:700;
+    text-shadow:0 0 18px rgba(255,122,26,0.45);
+  }
+
+  ::-webkit-scrollbar{width:10px;}
+  ::-webkit-scrollbar-track{background:var(--ink);}
+  ::-webkit-scrollbar-thumb{background:var(--line); border-radius:6px;}
+
+  .marker-plate{
+    width:10px; height:10px; border-radius:2px;
+    background:var(--gradient);
+    transform:rotate(45deg);
+  }
+
+  input, select, textarea{
+    background:rgba(255,255,255,0.03);
+    border:1px solid var(--line);
+    color:var(--bone);
+  }
+  input:focus, select:focus, textarea:focus{
+    outline:none; border-color:var(--orange); box-shadow:0 0 0 3px rgba(255,122,26,0.15);
+  }
+  input::placeholder, textarea::placeholder{color:#6b6b70;}
+
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{
+    outline:2px solid var(--orange); outline-offset:2px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+
+  .gallery-item{position:relative; overflow:hidden; cursor:pointer;}
+  .gallery-item img{transition:transform .6s ease, filter .6s ease;}
+  .gallery-item:hover img{transform:scale(1.08); filter:brightness(0.7);}
+
+  .no-scrollbar::-webkit-scrollbar{display:none;}
+  .no-scrollbar{-ms-overflow-style:none; scrollbar-width:none;}
+</style>
+</head>
+
+<body class="antialiased">
+
+<!-- ===================== HEADER ===================== -->
+<header id="site-header" class="fixed top-0 left-0 w-full z-50 py-4">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2 shrink-0">
+      <span class="font-display text-2xl md:text-3xl tracking-wide text-bone">MONSTER<span class="text-gradient">X</span></span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-8 font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">
+      <a href="#home" class="hover:text-white transition-colors">Home</a>
+      <a href="#about" class="hover:text-white transition-colors">About</a>
+      <a href="#programs" class="hover:text-white transition-colors">Programs</a>
+      <a href="#trainers" class="hover:text-white transition-colors">Trainers</a>
+      <a href="#membership" class="hover:text-white transition-colors">Membership</a>
+      <a href="#gallery" class="hover:text-white transition-colors">Gallery</a>
+      <a href="#testimonials" class="hover:text-white transition-colors">Testimonials</a>
+      <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a href="#free-trial" class="hidden sm:inline-block btn-primary px-5 py-2.5 rounded-md text-xs">Free Trial</a>
+      <button id="menu-btn" aria-label="Open menu" aria-expanded="false" class="lg:hidden p-2 rounded-md border border-[color:var(--line)]">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- mobile menu -->
+  <div id="mobile-menu" class="lg:hidden hidden fixed inset-0 top-0 bg-[color:var(--ink)]/98 backdrop-blur z-40 px-6 pt-24 pb-10 flex flex-col gap-6">
+    <button id="menu-close" aria-label="Close menu" class="absolute top-5 right-5 p-2 border border-[color:var(--line)] rounded-md"><i data-lucide="x" class="w-6 h-6"></i></button>
+    <nav class="flex flex-col gap-5 font-display text-3xl">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#programs" class="mobile-link">Programs</a>
+      <a href="#trainers" class="mobile-link">Trainers</a>
+      <a href="#membership" class="mobile-link">Membership</a>
+      <a href="#gallery" class="mobile-link">Gallery</a>
+      <a href="#testimonials" class="mobile-link">Testimonials</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </nav>
+    <a href="#free-trial" class="mobile-link btn-primary text-center py-4 rounded-md mt-auto">Free Trial</a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section id="home" class="relative min-h-screen flex items-end pb-20 pt-32">
+  <div class="absolute inset-0 -z-10">
+    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80" alt="Athlete lifting heavy barbell in a dramatic dark gym" class="w-full h-full object-cover" />
+    <div class="absolute inset-0" style="background:linear-gradient(180deg, rgba(10,10,11,0.55) 0%, rgba(10,10,11,0.55) 40%, rgba(10,10,11,0.97) 100%);"></div>
+    <div class="absolute inset-0" style="background:linear-gradient(90deg, rgba(10,10,11,0.85) 0%, rgba(10,10,11,0.15) 55%, rgba(10,10,11,0.7) 100%);"></div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-5 md:px-8 w-full">
+    <p class="eyebrow reveal mb-5">EST. [YEAR] — [ENTER CITY / AREA]</p>
+    <h1 class="reveal font-display text-[15vw] sm:text-[9vw] lg:text-[6.4rem] leading-[0.92] uppercase max-w-5xl">
+      Build Your <span class="text-gradient">Strongest</span> Self.
+    </h1>
+    <p class="reveal max-w-xl mt-6 text-base md:text-lg text-[color:var(--smoke)]">
+      Train harder. Get stronger. Feel unstoppable at Monster X Unisex Fitness Gym.
+    </p>
+
+    <div class="reveal flex flex-col sm:flex-row gap-4 mt-9">
+      <a href="#free-trial" class="btn-primary px-8 py-4 rounded-md text-center text-sm">Start Your Free Trial</a>
+      <a href="#membership" class="btn-outline px-8 py-4 rounded-md text-center text-sm">Explore Memberships</a>
+    </div>
+
+    <div id="stat-ticker" class="reveal grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-10 mt-16 border-t border-[color:var(--line)] pt-8">
+      <div>
+        <div class="scoreboard text-3xl md:text-5xl text-gradient" data-count="500" data-suffix="+">0</div>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-[color:var(--smoke)] mt-1">Active Members</p>
+      </div>
+      <div>
+        <div class="scoreboard text-3xl md:text-5xl text-gradient" data-count="20" data-suffix="+">0</div>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-[color:var(--smoke)] mt-1">Training Programs</p>
+      </div>
+      <div>
+        <div class="scoreboard text-3xl md:text-5xl text-gradient" data-count="10" data-suffix="+">0</div>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-[color:var(--smoke)] mt-1">Expert Trainers</p>
+      </div>
+      <div>
+        <div class="scoreboard text-3xl md:text-5xl text-gradient"><span>7</span> Days</div>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-[color:var(--smoke)] mt-1">Open Every Week</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="section-pad">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal order-2 lg:order-1">
+      <p class="eyebrow mb-4">About Monster X</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase leading-[0.95]">More Than<br/>A <span class="text-gradient">Gym.</span></h2>
+      <div class="divider-tape my-6"></div>
+      <p class="text-[color:var(--smoke)] text-base md:text-lg leading-relaxed">
+        Monster X Unisex Fitness Gym is built for people who are serious about becoming stronger, healthier and more confident. Every rack, every class and every coach exists for one purpose — your progress.
+      </p>
+      <ul class="grid grid-cols-2 gap-x-6 gap-y-3 mt-8 text-sm">
+        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[color:var(--orange)]"></i>Modern Equipment</li>
+        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[color:var(--orange)]"></i>Professional Trainers</li>
+        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[color:var(--orange)]"></i>Friendly Environment</li>
+        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[color:var(--orange)]"></i>Personalized Guidance</li>
+        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[color:var(--orange)]"></i>Strength &amp; Cardio</li>
+        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[color:var(--orange)]"></i>Functional Fitness</li>
+        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[color:var(--orange)]"></i>Weight Management</li>
+        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[color:var(--orange)]"></i>Real Community</li>
+      </ul>
+      <a href="#programs" class="btn-outline inline-block px-7 py-3.5 rounded-md text-sm mt-9">Learn More</a>
+    </div>
+    <div class="reveal order-1 lg:order-2 relative">
+      <div class="aspect-[4/5] rounded-xl overflow-hidden card">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1000&q=80" alt="Interior view of Monster X gym floor with equipment" class="w-full h-full object-cover" />
+      </div>
+      <div class="absolute -bottom-6 -left-6 hidden md:block card-glass rounded-lg p-5 max-w-[220px]">
+        <p class="font-display text-3xl text-gradient">[YEAR]</p>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-[color:var(--smoke)]">Founded &amp; still growing strong</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY MONSTER X ===================== -->
+<section class="section-pad bg-[color:var(--char)] clip-diag-t clip-diag-b -mt-8">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 pt-8 pb-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow mb-4">The Monster X Difference</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Why Train At Monster X?</h2>
+    </div>
+    <div id="why-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+  </div>
+</section>
+
+<!-- ===================== PROGRAMS ===================== -->
+<section id="programs" class="section-pad">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="reveal flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
+      <div>
+        <p class="eyebrow mb-4">Programs</p>
+        <h2 class="font-display text-4xl md:text-6xl uppercase">Train Your Way.</h2>
+      </div>
+      <p class="text-[color:var(--smoke)] max-w-sm text-sm">Eight ways to reach your goal — pick one, mix a few, or let a coach build your plan.</p>
+    </div>
+    <div id="programs-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+  </div>
+</section>
+
+<!-- ===================== TRAINERS ===================== -->
+<section id="trainers" class="section-pad bg-[color:var(--char)] clip-diag-t clip-diag-b -mt-8">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 pt-8 pb-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow mb-4">Your Coaches</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Meet Your Trainers</h2>
+    </div>
+    <div id="trainers-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </div>
+</section>
+
+<!-- ===================== MEMBERSHIP ===================== -->
+<section id="membership" class="section-pad">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow mb-4">Membership</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Choose Your Membership</h2>
+    </div>
+    <div id="membership-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+    <div class="reveal mt-14 card-glass rounded-xl p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h3 class="font-display text-2xl md:text-3xl uppercase">Not Sure Which Plan Is Right For You?</h3>
+        <p class="text-[color:var(--smoke)] text-sm mt-2">Talk to our team — we'll match a plan to your goal and budget, no pressure.</p>
+      </div>
+      <a href="#free-trial" class="btn-primary px-8 py-4 rounded-md text-sm whitespace-nowrap">Get Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FREE TRIAL ===================== -->
+<section id="free-trial" class="relative section-pad">
+  <div class="absolute inset-0 -z-10">
+    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1920&q=80" alt="Gym members training with dramatic lighting" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-[color:var(--ink)]/90"></div>
+  </div>
+  <div class="max-w-5xl mx-auto px-5 md:px-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow mb-4">No Commitment</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Ready To Experience Monster X?</h2>
+      <p class="text-[color:var(--smoke)] mt-4">Try the gym before you commit.</p>
+    </div>
+
+    <form id="trial-form" class="reveal card-glass rounded-xl p-6 md:p-10 grid md:grid-cols-2 gap-5" novalidate>
+      <div>
+        <label class="font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">Full Name <span class="text-[color:var(--red)]">*</span></label>
+        <input required type="text" name="name" class="w-full mt-2 rounded-md px-4 py-3 text-sm" placeholder="Your full name" />
+        <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Please enter your name.</p>
+      </div>
+      <div>
+        <label class="font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">Phone Number <span class="text-[color:var(--red)]">*</span></label>
+        <input required type="tel" name="phone" class="w-full mt-2 rounded-md px-4 py-3 text-sm" placeholder="[ENTER PHONE NUMBER]" />
+        <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Please enter a valid phone number.</p>
+      </div>
+      <div>
+        <label class="font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">Email <span class="text-[color:var(--red)]">*</span></label>
+        <input required type="email" name="email" class="w-full mt-2 rounded-md px-4 py-3 text-sm" placeholder="you@example.com" />
+        <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Please enter a valid email.</p>
+      </div>
+      <div>
+        <label class="font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">Age <span class="text-[color:var(--red)]">*</span></label>
+        <input required type="number" min="10" max="99" name="age" class="w-full mt-2 rounded-md px-4 py-3 text-sm" placeholder="e.g. 28" />
+        <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Please enter a valid age.</p>
+      </div>
+      <div>
+        <label class="font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">Fitness Goal <span class="text-[color:var(--red)]">*</span></label>
+        <select required name="goal" class="w-full mt-2 rounded-md px-4 py-3 text-sm">
+          <option value="">Select a goal</option>
+          <option>Weight Loss</option>
+          <option>Muscle Gain</option>
+          <option>Strength</option>
+          <option>General Fitness</option>
+          <option>Bodybuilding</option>
+          <option>Improve Stamina</option>
+          <option>Other</option>
+        </select>
+        <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Please select a goal.</p>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div>
+          <label class="font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">Pref. Date <span class="text-[color:var(--red)]">*</span></label>
+          <input required type="date" name="date" class="w-full mt-2 rounded-md px-4 py-3 text-sm" />
+          <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Pick a date.</p>
+        </div>
+        <div>
+          <label class="font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">Pref. Time <span class="text-[color:var(--red)]">*</span></label>
+          <input required type="time" name="time" class="w-full mt-2 rounded-md px-4 py-3 text-sm" />
+          <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Pick a time.</p>
+        </div>
+      </div>
+
+      <div class="md:col-span-2 mt-2">
+        <button type="submit" class="btn-primary w-full py-4 rounded-md text-sm flex items-center justify-center gap-2">
+          <span id="trial-btn-text">Book Free Trial</span>
+          <i data-lucide="loader-2" id="trial-spinner" class="w-4 h-4 animate-spin hidden"></i>
+        </button>
+      </div>
+
+      <div id="trial-success" class="md:col-span-2 hidden card rounded-md p-5 flex items-start gap-3 border-l-4" style="border-left-color:var(--orange);">
+        <i data-lucide="check-circle-2" class="w-5 h-5 text-[color:var(--orange)] shrink-0 mt-0.5"></i>
+        <p class="text-sm">Your free trial request has been received. Our team will contact you shortly.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== FACILITIES ===================== -->
+<section class="section-pad bg-[color:var(--char)] clip-diag-t clip-diag-b -mt-8">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 pt-8 pb-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow mb-4">Facilities</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Everything You Need To Train Hard.</h2>
+    </div>
+    <div id="facilities-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+  </div>
+</section>
+
+<!-- ===================== EQUIPMENT ===================== -->
+<section class="section-pad">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow mb-4">Equipment</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Built With The Best Gear.</h2>
+    </div>
+    <div id="equipment-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5"></div>
+  </div>
+</section>
+
+<!-- ===================== TRANSFORMATIONS ===================== -->
+<section class="section-pad bg-[color:var(--char)] clip-diag-t clip-diag-b -mt-8">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 pt-8 pb-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow mb-4">Results</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Real People. Real Progress.</h2>
+      <p class="text-[color:var(--smoke)] text-xs mt-3">Individual results vary based on effort, consistency and starting point.</p>
+    </div>
+    <div id="transform-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section id="gallery" class="section-pad">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-10">
+      <p class="eyebrow mb-4">Gallery</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Inside Monster X</h2>
+    </div>
+    <div id="gallery-filters" class="reveal flex flex-wrap justify-center gap-3 mb-10 font-mono text-xs uppercase tracking-widest"></div>
+    <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-3 gap-4"></div>
+  </div>
+</section>
+
+<!-- lightbox -->
+<div id="lightbox" class="hidden fixed inset-0 bg-black/95 z-[100] flex items-center justify-center p-4">
+  <button id="lightbox-close" class="absolute top-6 right-6 p-2 border border-[color:var(--line)] rounded-md text-white"><i data-lucide="x" class="w-6 h-6"></i></button>
+  <img id="lightbox-img" src="" alt="" class="max-h-[85vh] max-w-full rounded-md object-contain" />
+</div>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section id="testimonials" class="section-pad bg-[color:var(--char)] clip-diag-t clip-diag-b -mt-8">
+  <div class="max-w-4xl mx-auto px-5 md:px-8 pt-8 pb-8">
+    <div class="reveal text-center mb-12">
+      <p class="eyebrow mb-4">Testimonials</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">What Our Members Say</h2>
+    </div>
+    <div class="reveal relative">
+      <div id="testimonial-track" class="overflow-hidden">
+        <div id="testimonial-inner" class="flex transition-transform duration-500 ease-out"></div>
+      </div>
+      <div class="flex items-center justify-center gap-6 mt-8">
+        <button id="t-prev" aria-label="Previous testimonial" class="p-3 rounded-full border border-[color:var(--line)] hover:border-[color:var(--orange)] transition-colors"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+        <div id="t-dots" class="flex gap-2"></div>
+        <button id="t-next" aria-label="Next testimonial" class="p-3 rounded-full border border-[color:var(--line)] hover:border-[color:var(--orange)] transition-colors"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TIMETABLE ===================== -->
+<section class="section-pad">
+  <div class="max-w-5xl mx-auto px-5 md:px-8">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow mb-4">Timetable</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Weekly Gym Hours</h2>
+    </div>
+    <div id="timetable" class="reveal card rounded-xl overflow-hidden divide-y divide-[color:var(--line)]"></div>
+    <div class="reveal flex flex-col sm:flex-row gap-4 mt-8">
+      <div class="card rounded-lg p-5 flex-1 flex items-center gap-4">
+        <div class="w-2.5 h-2.5 rounded-full bg-gradient-brand shrink-0"></div>
+        <div><p class="font-semibold text-sm">Peak Hours</p><p class="text-xs text-[color:var(--smoke)] font-mono">6:00 – 9:00 AM &amp; 6:00 – 9:00 PM</p></div>
+      </div>
+      <div class="card rounded-lg p-5 flex-1 flex items-center gap-4">
+        <div class="w-2.5 h-2.5 rounded-full bg-[color:var(--line)] shrink-0"></div>
+        <div><p class="font-semibold text-sm">Off-Peak Hours</p><p class="text-xs text-[color:var(--smoke)] font-mono">10:00 AM – 5:00 PM</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section-pad bg-[color:var(--char)] clip-diag-t clip-diag-b -mt-8">
+  <div class="max-w-3xl mx-auto px-5 md:px-8 pt-8 pb-8">
+    <div class="reveal text-center mb-12">
+      <p class="eyebrow mb-4">FAQ</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase">Got Questions?</h2>
+    </div>
+    <div id="faq-list" class="reveal space-y-3"></div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section-pad">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-10">
+    <div class="reveal">
+      <p class="eyebrow mb-4">Contact</p>
+      <h2 class="font-display text-4xl md:text-6xl uppercase mb-8">Let's Get Started.</h2>
+
+      <div class="card rounded-xl p-6 md:p-8 space-y-5">
+        <div class="flex items-center gap-4">
+          <div class="w-11 h-11 rounded-md bg-gradient-brand flex items-center justify-center shrink-0"><i data-lucide="dumbbell" class="w-5 h-5 text-white"></i></div>
+          <div><p class="text-xs font-mono uppercase tracking-widest text-[color:var(--smoke)]">Gym</p><p class="font-semibold">Monster X Unisex Fitness Gym</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-11 h-11 rounded-md bg-gradient-brand flex items-center justify-center shrink-0"><i data-lucide="map-pin" class="w-5 h-5 text-white"></i></div>
+          <div><p class="text-xs font-mono uppercase tracking-widest text-[color:var(--smoke)]">Address</p><p class="font-semibold">[ENTER FULL GYM ADDRESS]</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-11 h-11 rounded-md bg-gradient-brand flex items-center justify-center shrink-0"><i data-lucide="phone" class="w-5 h-5 text-white"></i></div>
+          <div><p class="text-xs font-mono uppercase tracking-widest text-[color:var(--smoke)]">Phone</p><p class="font-semibold">[ENTER PHONE NUMBER]</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-11 h-11 rounded-md bg-gradient-brand flex items-center justify-center shrink-0"><i data-lucide="mail" class="w-5 h-5 text-white"></i></div>
+          <div><p class="text-xs font-mono uppercase tracking-widest text-[color:var(--smoke)]">Email</p><p class="font-semibold">[ENTER EMAIL]</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-11 h-11 rounded-md bg-gradient-brand flex items-center justify-center shrink-0"><i data-lucide="clock" class="w-5 h-5 text-white"></i></div>
+          <div><p class="text-xs font-mono uppercase tracking-widest text-[color:var(--smoke)]">Hours</p><p class="font-semibold">Mon–Sat: [TIME] &nbsp;•&nbsp; Sun: [TIME]</p></div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-3">
+          <a href="tel:[ENTER PHONE NUMBER]" class="btn-primary flex-1 text-center py-3.5 rounded-md text-xs flex items-center justify-center gap-2"><i data-lucide="phone-call" class="w-4 h-4"></i>Call Now</a>
+          <a href="https://wa.me/[ENTER WHATSAPP NUMBER]" target="_blank" rel="noopener" class="btn-outline flex-1 text-center py-3.5 rounded-md text-xs flex items-center justify-center gap-2"><i data-lucide="message-circle" class="w-4 h-4"></i>WhatsApp</a>
+          <a href="[ENTER GOOGLE MAPS URL]" target="_blank" rel="noopener" class="btn-outline flex-1 text-center py-3.5 rounded-md text-xs flex items-center justify-center gap-2"><i data-lucide="navigation" class="w-4 h-4"></i>Directions</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="rounded-xl overflow-hidden card aspect-[4/3] lg:aspect-auto lg:h-[calc(100%-0px)] flex items-center justify-center relative min-h-[320px]">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=80" alt="Map placeholder area near gym location" class="w-full h-full object-cover opacity-40" />
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+          <i data-lucide="map" class="w-10 h-10 text-[color:var(--orange)] mb-3"></i>
+          <p class="font-display text-xl uppercase">Google Maps Embed</p>
+          <p class="text-xs text-[color:var(--smoke)] mt-1 max-w-xs">Replace with an embedded map using: [ENTER GOOGLE MAPS URL]</p>
+        </div>
+      </div>
+
+      <form id="contact-form" class="card rounded-xl p-6 md:p-8 mt-6 space-y-4" novalidate>
+        <p class="font-display text-xl uppercase mb-1">Send An Enquiry</p>
+        <div>
+          <input required type="text" name="name" class="w-full rounded-md px-4 py-3 text-sm" placeholder="Full name *" />
+          <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Please enter your name.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <input required type="tel" name="phone" class="w-full rounded-md px-4 py-3 text-sm" placeholder="Phone *" />
+            <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Enter a valid phone number.</p>
+          </div>
+          <div>
+            <input required type="email" name="email" class="w-full rounded-md px-4 py-3 text-sm" placeholder="Email *" />
+            <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Enter a valid email.</p>
+          </div>
+        </div>
+        <div>
+          <textarea required name="message" rows="4" class="w-full rounded-md px-4 py-3 text-sm" placeholder="Your message *"></textarea>
+          <p class="field-error text-xs text-[color:var(--red)] mt-1 hidden">Please enter a message.</p>
+        </div>
+        <button type="submit" class="btn-primary w-full py-3.5 rounded-md text-sm flex items-center justify-center gap-2">
+          <span class="contact-btn-text">Submit Enquiry</span>
+          <i data-lucide="loader-2" class="contact-spinner w-4 h-4 animate-spin hidden"></i>
+        </button>
+        <div class="contact-success hidden card rounded-md p-4 flex items-start gap-3 border-l-4" style="border-left-color:var(--orange);">
+          <i data-lucide="check-circle-2" class="w-5 h-5 text-[color:var(--orange)] shrink-0 mt-0.5"></i>
+          <p class="text-sm">Thanks — we've received your enquiry and will get back to you shortly.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="border-t border-[color:var(--line)] pt-16 pb-8 bg-[color:var(--char)]">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <span class="font-display text-2xl">MONSTER<span class="text-gradient">X</span></span>
+      <p class="text-[color:var(--smoke)] text-sm mt-4 leading-relaxed">"Train Hard. Stay Strong. Become a Monster."</p>
+      <div class="flex gap-3 mt-6">
+        <a href="[INSTAGRAM URL]" aria-label="Instagram" class="w-9 h-9 rounded-md border border-[color:var(--line)] flex items-center justify-center hover:border-[color:var(--orange)] transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+        <a href="[FACEBOOK URL]" aria-label="Facebook" class="w-9 h-9 rounded-md border border-[color:var(--line)] flex items-center justify-center hover:border-[color:var(--orange)] transition-colors"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+        <a href="[YOUTUBE URL]" aria-label="YouTube" class="w-9 h-9 rounded-md border border-[color:var(--line)] flex items-center justify-center hover:border-[color:var(--orange)] transition-colors"><i data-lucide="youtube" class="w-4 h-4"></i></a>
+        <a href="[GOOGLE BUSINESS PROFILE URL]" aria-label="Google Business Profile" class="w-9 h-9 rounded-md border border-[color:var(--line)] flex items-center justify-center hover:border-[color:var(--orange)] transition-colors"><i data-lucide="map-pin" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+    <div>
+      <p class="font-mono text-xs uppercase tracking-widest text-[color:var(--orange)] mb-4">Quick Links</p>
+      <ul class="space-y-2.5 text-sm text-[color:var(--smoke)]">
+        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+        <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+        <li><a href="#programs" class="hover:text-white transition-colors">Programs</a></li>
+        <li><a href="#trainers" class="hover:text-white transition-colors">Trainers</a></li>
+        <li><a href="#membership" class="hover:text-white transition-colors">Membership</a></li>
+        <li><a href="#gallery" class="hover:text-white transition-colors">Gallery</a></li>
+        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-mono text-xs uppercase tracking-widest text-[color:var(--orange)] mb-4">Programs</p>
+      <ul class="space-y-2.5 text-sm text-[color:var(--smoke)]">
+        <li>Strength Training</li>
+        <li>Weight Loss</li>
+        <li>Muscle Building</li>
+        <li>Personal Training</li>
+        <li>HIIT</li>
+        <li>Functional Training</li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-mono text-xs uppercase tracking-widest text-[color:var(--orange)] mb-4">Contact</p>
+      <ul class="space-y-2.5 text-sm text-[color:var(--smoke)]">
+        <li>[ENTER FULL GYM ADDRESS]</li>
+        <li>[ENTER PHONE NUMBER]</li>
+        <li>[ENTER WHATSAPP NUMBER]</li>
+        <li>[ENTER EMAIL]</li>
+        <li>Mon–Sat: [TIME] • Sun: [TIME]</li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 mt-12 pt-6 border-t border-[color:var(--line)] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[color:var(--smoke)]">
+    <p>© 2026 Monster X Unisex Fitness Gym. All Rights Reserved.</p>
+    <div class="flex gap-6"><a href="#" class="hover:text-white transition-colors">Privacy Policy</a><a href="#" class="hover:text-white transition-colors">Terms &amp; Conditions</a></div>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+   class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
+  <i data-lucide="message-circle" class="w-7 h-7 text-white"></i>
+</a>
+
+<script>
+lucide.createIcons();
+
+/* =========================================================
+   CENTRALIZED CONFIG — edit this object to update the site
+========================================================= */
+const CONFIG = {
+  business: {
+    name: "Monster X Unisex Fitness Gym",
+    phone: "[ENTER PHONE NUMBER]",
+    whatsapp: "[ENTER WHATSAPP NUMBER]",
+    email: "[ENTER EMAIL]",
+    address: "[ENTER FULL GYM ADDRESS]",
+    mapsUrl: "[ENTER GOOGLE MAPS URL]"
+  },
+  why: [
+    {icon:"dumbbell", title:"Premium Equipment", text:"Modern strength and cardio equipment."},
+    {icon:"users", title:"Expert Trainers", text:"Experienced trainers who help you train correctly."},
+    {icon:"heart-handshake", title:"Unisex Environment", text:"Comfortable and welcoming environment for everyone."},
+    {icon:"target", title:"Personalized Training", text:"Workout guidance based on individual goals."},
+    {icon:"wallet", title:"Flexible Memberships", text:"Plans designed for different budgets and goals."},
+    {icon:"sparkles", title:"Clean & Hygienic", text:"Well-maintained and hygienic training environment."},
+    {icon:"users-round", title:"Supportive Community", text:"Train with motivated people."},
+    {icon:"trending-up", title:"Results Driven", text:"Focus on sustainable progress and measurable results."}
+  ],
+  programs: [
+    {img:"https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=600&q=80", icon:"dumbbell", title:"Strength Training", text:"Build muscle, improve strength and increase performance."},
+    {img:"https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?auto=format&fit=crop&w=600&q=80", icon:"flame", title:"Weight Loss", text:"Structured workouts designed to support healthy weight management."},
+    {img:"https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=600&q=80", icon:"bicep-flexed", title:"Muscle Building", text:"Progressive resistance training for muscle development."},
+    {img:"https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=600&q=80", icon:"user-check", title:"Personal Training", text:"One-on-one coaching with an experienced trainer."},
+    {img:"https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=600&q=80", icon:"move", title:"Functional Training", text:"Improve mobility, balance, coordination and everyday performance."},
+    {img:"https://images.unsplash.com/photo-1584466977773-e625c37cdd50?auto=format&fit=crop&w=600&q=80", icon:"heart-pulse", title:"Cardio Training", text:"Improve cardiovascular fitness and endurance."},
+    {img:"https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80", icon:"timer", title:"HIIT", text:"High-intensity workouts for conditioning and fitness."},
+    {img:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80", icon:"footprints", title:"Beginner Program", text:"A structured introduction for people new to the gym."}
+  ],
+  trainers: [
+    {img:"https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=500&q=80", name:"[Trainer Name]", role:"Certified Fitness Trainer", exp:"8+ Years", spec:"Strength Training, Weight Management, Muscle Building"},
+    {img:"https://images.unsplash.com/photo-1571388208497-71bedc66e932?auto=format&fit=crop&w=500&q=80", name:"[Trainer Name]", role:"Personal Training Coach", exp:"6+ Years", spec:"Functional Fitness, Weight Loss, Mobility"},
+    {img:"https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=500&q=80", name:"[Trainer Name]", role:"Strength & Conditioning Coach", exp:"10+ Years", spec:"Powerlifting, HIIT, Athletic Performance"},
+    {img:"https://images.unsplash.com/photo-1607962837359-5e7e89f86776?auto=format&fit=crop&w=500&q=80", name:"[Trainer Name]", role:"Group Fitness Trainer", exp:"5+ Years", spec:"HIIT, Cardio, Beginner Coaching"}
+  ],
+  membership: [
+    {name:"Monthly", price:"[PRICE]", popular:false, features:["Full gym access","Cardio access","Strength equipment","Group training"]},
+    {name:"Quarterly", price:"[PRICE]", popular:false, features:["Full gym access","Cardio access","Strength equipment","Group training","Locker access"]},
+    {name:"Half-Yearly", price:"[PRICE]", popular:true, features:["Full gym access","Cardio access","Strength equipment","Group training","Trainer guidance","Locker access"]},
+    {name:"Yearly", price:"[PRICE]", popular:false, features:["Full gym access","Cardio access","Strength equipment","Group training","Trainer guidance","Locker access","Priority booking"]}
+  ],
+  facilities: [
+    {icon:"dumbbell", label:"Strength Area"}, {icon:"heart-pulse", label:"Cardio Zone"},
+    {icon:"weight", label:"Free Weights"}, {icon:"move-3d", label:"Functional Area"},
+    {icon:"user-check", label:"Personal Training Area"}, {icon:"door-open", label:"Changing Rooms"},
+    {icon:"lock", label:"Lockers"}, {icon:"droplets", label:"Drinking Water"},
+    {icon:"music", label:"Music System"}, {icon:"wind", label:"Air Conditioning"},
+    {icon:"car", label:"Parking"}, {icon:"sparkles", label:"Clean Training Environment"}
+  ],
+  equipment: [
+    {img:"https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=500&q=80", label:"Treadmills"},
+    {img:"https://images.unsplash.com/photo-1570829460005-c840387bb1ca?auto=format&fit=crop&w=500&q=80", label:"Cross Trainers"},
+    {img:"https://images.unsplash.com/photo-1591291621060-5da3966e3d4d?auto=format&fit=crop&w=500&q=80", label:"Exercise Bikes"},
+    {img:"https://images.unsplash.com/photo-1533560904424-a0c61dc306fc?auto=format&fit=crop&w=500&q=80", label:"Squat Racks"},
+    {img:"https://images.unsplash.com/photo-1583500178690-f7fd3fbe1e0e?auto=format&fit=crop&w=500&q=80", label:"Smith Machines"},
+    {img:"https://images.unsplash.com/photo-1584466977773-e625c37cdd50?auto=format&fit=crop&w=500&q=80", label:"Cable Machines"},
+    {img:"https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=500&q=80", label:"Dumbbells"},
+    {img:"https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=500&q=80", label:"Barbells"}
+  ],
+  transformations: [
+    {before:"https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=400&q=60", after:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=400&q=80", duration:"5 Months", goal:"Weight Loss", story:"Lost 12 kg in 5 months. Built strength and confidence through consistent training."},
+    {before:"https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=400&q=60", after:"https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=400&q=80", duration:"8 Months", goal:"Muscle Gain", story:"Gained visible lean muscle with a structured strength program and steady nutrition."},
+    {before:"https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?auto=format&fit=crop&w=400&q=60", after:"https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=400&q=80", duration:"4 Months", goal:"General Fitness", story:"Improved stamina and energy levels through regular functional training sessions."}
+  ],
+  gallery: [
+    {img:"https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=80", cat:"Training"},
+    {img:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80", cat:"Gym"},
+    {img:"https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=700&q=80", cat:"Equipment"},
+    {img:"https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=700&q=80", cat:"Trainers"},
+    {img:"https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=700&q=80", cat:"Members"},
+    {img:"https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80", cat:"Gym"},
+    {img:"https://images.unsplash.com/photo-1584466977773-e625c37cdd50?auto=format&fit=crop&w=700&q=80", cat:"Equipment"},
+    {img:"https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=700&q=80", cat:"Events"},
+    {img:"https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?auto=format&fit=crop&w=700&q=80", cat:"Members"}
+  ],
+  testimonials: [
+    {text:"Great equipment, friendly trainers and a motivating atmosphere. I've genuinely started enjoying my workouts.", name:"[Member Name]", duration:"Member for 1 Year"},
+    {text:"The trainers are supportive and actually pay attention to technique. Highly recommended.", name:"[Member Name]", duration:"Member for 8 Months"},
+    {text:"Clean, well-equipped and never overcrowded. Monster X has made showing up so much easier.", name:"[Member Name]", duration:"Member for 6 Months"},
+    {text:"I walked in as a complete beginner and the coaches made me feel comfortable from day one.", name:"[Member Name]", duration:"Member for 3 Months"}
+  ],
+  timetable: [
+    {day:"Monday", hours:"6:00 AM - 10:00 PM"}, {day:"Tuesday", hours:"6:00 AM - 10:00 PM"},
+    {day:"Wednesday", hours:"6:00 AM - 10:00 PM"}, {day:"Thursday", hours:"6:00 AM - 10:00 PM"},
+    {day:"Friday", hours:"6:00 AM - 10:00 PM"}, {day:"Saturday", hours:"6:00 AM - 10:00 PM"},
+    {day:"Sunday", hours:"7:00 AM - 1:00 PM"}
+  ],
+  faq: [
+    {q:"What are your membership prices?", a:"Pricing varies by plan duration — see the Membership section above for Monthly, Quarterly, Half-Yearly and Yearly rates, or contact us for the latest offers."},
+    {q:"Do you offer a free trial?", a:"Yes — book a free trial session using the form above and our team will confirm your slot."},
+    {q:"Is the gym unisex?", a:"Yes, Monster X is a unisex gym welcoming all members in a comfortable, respectful environment."},
+    {q:"Do you provide personal training?", a:"Yes, one-on-one personal training is available with our certified trainers."},
+    {q:"Do beginners need a trainer?", a:"It's optional but recommended — our beginner program and trainers help you start safely and correctly."},
+    {q:"What should I bring to the gym?", a:"Comfortable workout clothes, athletic shoes, a water bottle and a towel."},
+    {q:"Do you have changing rooms?", a:"Yes, clean and well-maintained changing rooms are available for all members."},
+    {q:"Do you have parking?", a:"Yes, parking is available for members — ask our front desk for details."},
+    {q:"What are your gym timings?", a:"Monday–Saturday: [TIME], Sunday: [TIME]. See the full timetable above."},
+    {q:"Can I freeze my membership?", a:"Membership freeze options may be available depending on your plan — please check with our team."},
+    {q:"Do you offer student discounts?", a:"Please contact us directly to ask about current student or corporate discounts."},
+    {q:"What payment methods do you accept?", a:"We accept major payment methods including cards, UPI and cash — ask our front desk for details."}
+  ]
+};
+
+/* ---------- helpers ---------- */
+function el(tag, cls, html){ const e=document.createElement(tag); if(cls) e.className=cls; if(html!==undefined) e.innerHTML=html; return e; }
+
+/* ---------- header shrink + mobile menu ---------- */
+const header = document.getElementById('site-header');
+window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 40));
+
+const menuBtn = document.getElementById('menu-btn');
+const menuClose = document.getElementById('menu-close');
+const mobileMenu = document.getElementById('mobile-menu');
+function openMenu(){ mobileMenu.classList.remove('hidden'); menuBtn.setAttribute('aria-expanded','true'); }
+function closeMenu(){ mobileMenu.classList.add('hidden'); menuBtn.setAttribute('aria-expanded','false'); }
+menuBtn.addEventListener('click', openMenu);
+menuClose.addEventListener('click', closeMenu);
+mobileMenu.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', closeMenu));
+
+/* ---------- WhatsApp float + contact button ---------- */
+const waMessage = encodeURIComponent("Hi Monster X Gym, I'm interested in joining the gym. Can you share the membership details?");
+const waHref = `https://wa.me/${CONFIG.business.whatsapp.replace(/[^\d]/g,'') || '0000000000'}?text=${waMessage}`;
+document.getElementById('wa-float').href = waHref;
+
+/* ---------- WHY GRID ---------- */
+const whyGrid = document.getElementById('why-grid');
+CONFIG.why.forEach(item => {
+  const card = el('div', 'reveal card rounded-xl p-6 hover:-translate-y-1 hover:border-[color:var(--orange)] transition-all duration-300');
+  card.innerHTML = `
+    <div class="w-11 h-11 rounded-md bg-gradient-brand flex items-center justify-center mb-4"><i data-lucide="${item.icon}" class="w-5 h-5 text-white"></i></div>
+    <h3 class="font-display text-lg uppercase mb-2">${item.title}</h3>
+    <p class="text-sm text-[color:var(--smoke)] leading-relaxed">${item.text}</p>`;
+  whyGrid.appendChild(card);
+});
+
+/* ---------- PROGRAMS GRID ---------- */
+const programsGrid = document.getElementById('programs-grid');
+CONFIG.programs.forEach(p => {
+  const card = el('div', 'reveal card rounded-xl overflow-hidden group hover:-translate-y-1 hover:border-[color:var(--orange)] transition-all duration-300');
+  card.innerHTML = `
+    <div class="aspect-[4/3] overflow-hidden"><img src="${p.img}" alt="${p.title} training at Monster X" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/></div>
+    <div class="p-5">
+      <div class="w-9 h-9 rounded-md bg-gradient-brand flex items-center justify-center mb-3 -mt-9 relative z-10 border-2 border-[color:var(--char)]"><i data-lucide="${p.icon}" class="w-4 h-4 text-white"></i></div>
+      <h3 class="font-display uppercase text-base mb-1.5">${p.title}</h3>
+      <p class="text-xs text-[color:var(--smoke)] leading-relaxed mb-3">${p.text}</p>
+      <a href="#contact" class="text-xs font-mono uppercase tracking-widest text-[color:var(--orange)] inline-flex items-center gap-1 hover:gap-2 transition-all">Learn More <i data-lucide="arrow-right" class="w-3 h-3"></i></a>
+    </div>`;
+  programsGrid.appendChild(card);
+});
+
+/* ---------- TRAINERS GRID ---------- */
+const trainersGrid = document.getElementById('trainers-grid');
+CONFIG.trainers.forEach(t => {
+  const card = el('div', 'reveal card rounded-xl overflow-hidden hover:-translate-y-1 hover:border-[color:var(--orange)] transition-all duration-300');
+  card.innerHTML = `
+    <div class="aspect-[4/5] overflow-hidden"><img src="${t.img}" alt="${t.name}, ${t.role} at Monster X" class="w-full h-full object-cover"/></div>
+    <div class="p-5">
+      <h3 class="font-display uppercase text-lg">${t.name}</h3>
+      <p class="text-xs font-mono text-[color:var(--orange)] uppercase tracking-widest mt-1">${t.role}</p>
+      <p class="text-xs text-[color:var(--smoke)] mt-3">Experience: <span class="text-[color:var(--bone)]">${t.exp}</span></p>
+      <p class="text-xs text-[color:var(--smoke)] mt-1">Specialization: <span class="text-[color:var(--bone)]">${t.spec}</span></p>
+      <div class="flex items-center justify-between mt-4">
+        <a href="#contact" class="text-xs font-mono uppercase tracking-widest border-b border-[color:var(--orange)] pb-0.5">View Profile</a>
+        <a href="[INSTAGRAM URL]" aria-label="${t.name} on Instagram"><i data-lucide="instagram" class="w-4 h-4 text-[color:var(--smoke)] hover:text-[color:var(--orange)] transition-colors"></i></a>
+      </div>
+    </div>`;
+  trainersGrid.appendChild(card);
+});
+
+/* ---------- MEMBERSHIP GRID ---------- */
+const membershipGrid = document.getElementById('membership-grid');
+CONFIG.membership.forEach(m => {
+  const card = el('div', `reveal rounded-xl p-6 flex flex-col relative ${m.popular ? 'card-glass border-2' : 'card'}`);
+  if (m.popular) card.style.borderColor = 'var(--orange)';
+  card.innerHTML = `
+    ${m.popular ? '<span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-brand text-white text-[10px] font-mono uppercase tracking-widest px-3 py-1 rounded-full">Most Popular</span>' : ''}
+    <p class="font-mono text-xs uppercase tracking-widest text-[color:var(--smoke)]">${m.name}</p>
+    <p class="font-display text-4xl mt-2">₹${m.price}</p>
+    <ul class="space-y-2.5 mt-6 mb-8 flex-1">
+      ${m.features.map(f => `<li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="w-3.5 h-3.5 text-[color:var(--orange)] shrink-0"></i>${f}</li>`).join('')}
+    </ul>
+    <a href="#free-trial" class="${m.popular ? 'btn-primary' : 'btn-outline'} text-center py-3 rounded-md text-xs">Join Now</a>`;
+  membershipGrid.appendChild(card);
+});
+
+/* ---------- FACILITIES GRID ---------- */
+const facilitiesGrid = document.getElementById('facilities-grid');
+CONFIG.facilities.forEach(f => {
+  const card = el('div', 'reveal card rounded-lg p-5 flex flex-col items-center text-center gap-3 hover:border-[color:var(--orange)] transition-colors');
+  card.innerHTML = `<div class="w-10 h-10 rounded-md bg-[color:var(--ink)] flex items-center justify-center"><i data-lucide="${f.icon}" class="w-5 h-5 text-[color:var(--orange)]"></i></div><p class="text-xs font-medium">${f.label}</p>`;
+  facilitiesGrid.appendChild(card);
+});
+
+/* ---------- EQUIPMENT GRID ---------- */
+const equipmentGrid = document.getElementById('equipment-grid');
+CONFIG.equipment.forEach(eq => {
+  const card = el('div', 'reveal rounded-lg overflow-hidden relative group aspect-square');
+  card.innerHTML = `<img src="${eq.img}" alt="${eq.label} at Monster X" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+  <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent flex items-end p-3"><p class="font-display uppercase text-sm">${eq.label}</p></div>`;
+  equipmentGrid.appendChild(card);
+});
+
+/* ---------- TRANSFORMATIONS ---------- */
+const transformGrid = document.getElementById('transform-grid');
+CONFIG.transformations.forEach(t => {
+  const card = el('div', 'reveal card rounded-xl overflow-hidden');
+  card.innerHTML = `
+    <div class="grid grid-cols-2">
+      <div class="relative aspect-square overflow-hidden"><img src="${t.before}" alt="Before transformation" class="w-full h-full object-cover"/><span class="absolute top-2 left-2 bg-black/70 text-[10px] font-mono uppercase tracking-widest px-2 py-1 rounded">Before</span></div>
+      <div class="relative aspect-square overflow-hidden"><img src="${t.after}" alt="After transformation" class="w-full h-full object-cover"/><span class="absolute top-2 left-2 bg-gradient-brand text-[10px] font-mono uppercase tracking-widest px-2 py-1 rounded">After</span></div>
+    </div>
+    <div class="p-5">
+      <div class="flex items-center gap-3 mb-2">
+        <span class="text-[10px] font-mono uppercase tracking-widest text-[color:var(--orange)] border border-[color:var(--orange)] rounded-full px-2.5 py-1">${t.goal}</span>
+        <span class="text-[10px] font-mono uppercase tracking-widest text-[color:var(--smoke)]">${t.duration}</span>
+      </div>
+      <p class="text-sm text-[color:var(--smoke)] leading-relaxed">${t.story}</p>
+    </div>`;
+  transformGrid.appendChild(card);
+});
+
+/* ---------- GALLERY ---------- */
+const galleryGrid = document.getElementById('gallery-grid');
+const galleryFilters = document.getElementById('gallery-filters');
+const categories = ["All", ...new Set(CONFIG.gallery.map(g => g.cat))];
+let activeCat = "All";
+
+function renderGallery(){
+  galleryGrid.innerHTML = "";
+  CONFIG.gallery.filter(g => activeCat==="All" || g.cat===activeCat).forEach((g,i) => {
+    const item = el('div', 'reveal in gallery-item rounded-lg overflow-hidden aspect-square');
+    item.innerHTML = `<img src="${g.img}" alt="${g.cat} at Monster X gym" class="w-full h-full object-cover"/>
+      <div class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/80 to-transparent">
+        <span class="text-[10px] font-mono uppercase tracking-widest">${g.cat}</span>
+      </div>`;
+    item.addEventListener('click', () => openLightbox(g.img));
+    galleryGrid.appendChild(item);
+  });
+}
+categories.forEach(cat => {
+  const btn = el('button', `px-4 py-2 rounded-full border transition-colors ${cat===activeCat ? 'border-[color:var(--orange)] text-[color:var(--orange)]' : 'border-[color:var(--line)] text-[color:var(--smoke)] hover:text-white'}`, cat);
+  btn.addEventListener('click', () => {
+    activeCat = cat;
+    [...galleryFilters.children].forEach(b => { b.classList.remove('border-[color:var(--orange)]','text-[color:var(--orange)]'); b.classList.add('border-[color:var(--line)]','text-[color:var(--smoke)]'); });
+    btn.classList.add('border-[color:var(--orange)]','text-[color:var(--orange)]');
+    btn.classList.remove('border-[color:var(--line)]','text-[color:var(--smoke)]');
+    renderGallery();
+  });
+  galleryFilters.appendChild(btn);
+});
+renderGallery();
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+function openLightbox(src){ lightboxImg.src = src; lightbox.classList.remove('hidden'); }
+document.getElementById('lightbox-close').addEventListener('click', () => lightbox.classList.add('hidden'));
+lightbox.addEventListener('click', e => { if(e.target===lightbox) lightbox.classList.add('hidden'); });
+
+/* ---------- TESTIMONIAL CAROUSEL ---------- */
+const tInner = document.getElementById('testimonial-inner');
+const tDots = document.getElementById('t-dots');
+let tIndex = 0;
+CONFIG.testimonials.forEach((t,i) => {
+  const slide = el('div', 'w-full shrink-0 px-2');
+  slide.innerHTML = `
+    <div class="card-glass rounded-xl p-8 md:p-10 text-center">
+      <div class="flex justify-center gap-1 mb-5">${'<i data-lucide="star" class="w-4 h-4 text-[color:var(--orange)] fill-[color:var(--orange)]"></i>'.repeat(5)}</div>
+      <p class="text-lg md:text-xl leading-relaxed font-medium">"${t.text}"</p>
+      <p class="font-display uppercase mt-6 text-base">${t.name}</p>
+      <p class="text-xs font-mono uppercase tracking-widest text-[color:var(--smoke)] mt-1">${t.duration}</p>
+    </div>`;
+  tInner.appendChild(slide);
+  const dot = el('button', `w-2 h-2 rounded-full transition-colors ${i===0?'bg-[color:var(--orange)]':'bg-[color:var(--line)]'}`);
+  dot.addEventListener('click', () => goToTestimonial(i));
+  tDots.appendChild(dot);
+});
+function goToTestimonial(i){
+  tIndex = (i + CONFIG.testimonials.length) % CONFIG.testimonials.length;
+  tInner.style.transform = `translateX(-${tIndex*100}%)`;
+  [...tDots.children].forEach((d,idx) => d.className = `w-2 h-2 rounded-full transition-colors ${idx===tIndex?'bg-[color:var(--orange)]':'bg-[color:var(--line)]'}`);
+}
+document.getElementById('t-prev').addEventListener('click', () => goToTestimonial(tIndex-1));
+document.getElementById('t-next').addEventListener('click', () => goToTestimonial(tIndex+1));
+let tAuto = setInterval(() => goToTestimonial(tIndex+1), 6000);
+document.getElementById('testimonial-track').addEventListener('mouseenter', () => clearInterval(tAuto));
+document.getElementById('testimonial-track').addEventListener('mouseleave', () => { tAuto = setInterval(() => goToTestimonial(tIndex+1), 6000); });
+
+/* ---------- TIMETABLE ---------- */
+const timetableEl = document.getElementById('timetable');
+CONFIG.timetable.forEach(row => {
+  const r = el('div', 'flex items-center justify-between px-6 py-4 hover:bg-white/[0.02] transition-colors');
+  r.innerHTML = `<span class="font-display uppercase tracking-wide text-sm md:text-base">${row.day}</span><span class="font-mono text-xs md:text-sm text-[color:var(--smoke)]">${row.hours}</span>`;
+  timetableEl.appendChild(r);
+});
+
+/* ---------- FAQ ACCORDION ---------- */
+const faqList = document.getElementById('faq-list');
+CONFIG.faq.forEach((item, i) => {
+  const wrap = el('div', 'card rounded-lg overflow-hidden');
+  wrap.innerHTML = `
+    <button class="faq-trigger w-full flex items-center justify-between text-left px-5 py-4 gap-4" aria-expanded="false">
+      <span class="font-medium text-sm md:text-base">${item.q}</span>
+      <i data-lucide="plus" class="faq-icon w-4 h-4 text-[color:var(--orange)] shrink-0 transition-transform"></i>
+    </button>
+    <div class="faq-panel max-h-0 overflow-hidden transition-all duration-300">
+      <p class="px-5 pb-4 text-sm text-[color:var(--smoke)] leading-relaxed">${item.a}</p>
+    </div>`;
+  const trigger = wrap.querySelector('.faq-trigger');
+  const panel = wrap.querySelector('.faq-panel');
+  const icon = wrap.querySelector('.faq-icon');
+  trigger.addEventListener('click', () => {
+    const isOpen = panel.style.maxHeight && panel.style.maxHeight !== '0px';
+    document.querySelectorAll('.faq-panel').forEach(p => p.style.maxHeight = '0px');
+    document.querySelectorAll('.faq-icon').forEach(ic => ic.style.transform = 'rotate(0deg)');
+    document.querySelectorAll('.faq-trigger').forEach(t => t.setAttribute('aria-expanded','false'));
+    if(!isOpen){
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+      icon.style.transform = 'rotate(45deg)';
+      trigger.setAttribute('aria-expanded','true');
+    }
+  });
+  faqList.appendChild(wrap);
+});
+
+/* ---------- FORM VALIDATION HELPERS ---------- */
+function validateForm(form){
+  let valid = true;
+  form.querySelectorAll('[required]').forEach(field => {
+    const errorEl = field.parentElement.querySelector('.field-error');
+    let fieldValid = field.value.trim() !== '';
+    if(field.type === 'email' && fieldValid) fieldValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value);
+    if(field.type === 'tel' && fieldValid) fieldValid = field.value.replace(/\D/g,'').length >= 7;
+    if(!fieldValid){
+      valid = false;
+      field.classList.add('!border-[color:var(--red)]');
+      if(errorEl) errorEl.classList.remove('hidden');
+    } else {
+      field.classList.remove('!border-[color:var(--red)]');
+      if(errorEl) errorEl.classList.add('hidden');
+    }
+  });
+  return valid;
+}
+
+/* Free Trial form */
+const trialForm = document.getElementById('trial-form');
+trialForm.addEventListener('submit', e => {
+  e.preventDefault();
+  if(!validateForm(trialForm)) return;
+  const btnText = document.getElementById('trial-btn-text');
+  const spinner = document.getElementById('trial-spinner');
+  btnText.textContent = 'Submitting...';
+  spinner.classList.remove('hidden');
+  trialForm.querySelector('button[type=submit]').disabled = true;
+  setTimeout(() => {
+    trialForm.reset();
+    trialForm.querySelectorAll('input, select').forEach(f => f.style.display='');
+    document.getElementById('trial-success').classList.remove('hidden');
+    btnText.textContent = 'Book Free Trial';
+    spinner.classList.add('hidden');
+    trialForm.querySelector('button[type=submit]').disabled = false;
+    [...trialForm.elements].forEach(elx => { if(elx.tagName!=='BUTTON') elx.closest('div')?.classList.add('hidden'); });
+  }, 1200);
+});
+
+/* Contact form */
+const contactForm = document.getElementById('contact-form');
+contactForm.addEventListener('submit', e => {
+  e.preventDefault();
+  if(!validateForm(contactForm)) return;
+  const btnText = contactForm.querySelector('.contact-btn-text');
+  const spinner = contactForm.querySelector('.contact-spinner');
+  const submitBtn = contactForm.querySelector('button[type=submit]');
+  btnText.textContent = 'Submitting...';
+  spinner.classList.remove('hidden');
+  submitBtn.disabled = true;
+  setTimeout(() => {
+    contactForm.reset();
+    contactForm.querySelector('.contact-success').classList.remove('hidden');
+    btnText.textContent = 'Submit Enquiry';
+    spinner.classList.add('hidden');
+    submitBtn.disabled = false;
+  }, 1200);
+});
+
+/* ---------- SCROLL REVEAL ---------- */
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('in'); revealObserver.unobserve(entry.target); } });
+}, {threshold:0.12});
+document.querySelectorAll('.reveal').forEach(elx => revealObserver.observe(elx));
+
+/* ---------- COUNTER ANIMATION ---------- */
+const counterObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      const target = entry.target;
+      const end = parseInt(target.dataset.count, 10);
+      const suffix = target.dataset.suffix || '';
+      let start = 0;
+      const duration = 1400;
+      const startTime = performance.now();
+      function tick(now){
+        const progress = Math.min((now - startTime)/duration, 1);
+        const value = Math.floor(progress * end);
+        target.textContent = value + suffix;
+        if(progress < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      counterObserver.unobserve(target);
+    }
+  });
+}, {threshold:0.5});
+document.querySelectorAll('[data-count]').forEach(elx => counterObserver.observe(elx));
+
+/* re-init icons after dynamic content injected */
+lucide.createIcons();
+</script>
+</body>
+</html>
